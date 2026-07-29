@@ -24,6 +24,7 @@ class Entry(BaseModel):
     integrations: list[
         Literal[
             "Anthropic",
+            "Atlassian",
             "AWS",
             "Azure",
             "Cisco",
